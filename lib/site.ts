@@ -38,7 +38,7 @@ export const site = {
   linkedin: "https://linkedin.com/",
 
   // SEO
-  url: "https://psicologia-camila.vercel.app",
+  url: "https://demo-psicologia-v1.ideawebx.com",
   locale: "es_AR",
 };
 
